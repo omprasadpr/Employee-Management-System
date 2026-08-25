@@ -21,10 +21,10 @@
         "salary": 35000.0
     },
     {
-        "employee_id": 104,
-        "name": "Test User",
-        "department": "QA",
+        "employee_id": 105,
+        "name": "om",
+        "department": "cse",
         "role": "Developer",
-        "salary": 60000.0
+        "salary": 40000.0
     }
 ]
